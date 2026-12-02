@@ -4,6 +4,10 @@ Aplikasi web sederhana untuk mengelola catatan (tambah, lihat, ubah, hapus). Sem
 
 Dibuat dengan HTML, CSS, dan JavaScript murni (tanpa framework dan tanpa instalasi).
 
+## Tampilan
+
+Tema buku tulis: daftar catatan di atas kertas bergaris dengan garis margin merah, formulir berupa sticky note kuning, dan latar meja berpola kotak-kotak.
+
 ## Fitur
 
 - Menampilkan daftar catatan dari API
